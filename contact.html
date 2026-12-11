@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caffeine Cove | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+   integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+   crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="shortcut icon" href="img/favicon.icon" type="image/x-icon">
+</head>
+<body>
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html"><img src="./img/logo.png" alt="Caffeine Cove" class="logo"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="contact" class="page-section">
+      <div class="container">
+        <div class="heading">
+          <span class="text-primary">What Happens Here</span>
+          <h2>Reservation Area</h2>
+        </div>
+
+        <div class="row">
+          <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110532.41302663537!2d31.06938774335939!3d30.03290120000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145847faded9b5fb%3A0xe323587f53ac642d!2sCaffeine!5e0!3m2!1sen!2seg!4v1795950993842!5m2!1sen!2seg"
+             width="600" height="450" style="border:0;" 
+             allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <div class="contant-content">
+            <h3>Book a Table</h3>
+            <form id="reservationForm">
+              <input type="text" name="name" id="name" placeholder="Full Name" required>
+              <input type="email" name="email" id="email" placeholder="Email Address" required>
+              <input type="number" name="persons" id="persons" placeholder="Number of Guests" min="1" max="20" required>
+              <input type="date" name="date" id="date" aria-label="Reservation Date" required>
+              <input type="time" name="time" id="time" aria-label="Reservation Time" required>
+              <textarea name="message" id="message" placeholder="Special Requests (e.g., quiet corner, window seat)" rows="6"></textarea>
+              <button type="submit" class="btn-submit">Book a Table</button>
+              <p id="formStatus" style="margin-top: 12px;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer_top">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <h3>About Info</h3>
+            <p>This is the perfect place to find a nice and cozy spot to sip some. You'll find the Java Jungle.</p>
+            <ul>
+              <li><i class="fa-solid fa-location-dot"></i> Address: Cairo, Egypt</li>
+              <li><i class="fa-solid fa-envelope"></i> Email: caffeine-cove.2007516@gmail.com</li>
+              <li><i class="fa-solid fa-phone"></i> Phone: 0112345678</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Follow Us On</h3>
+            <ul>
+              <li><a href="#"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+              <li><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+              <li><a href="#"><i class="fa-brands fa-tiktok"></i> Tiktok</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; All rights reserved | Made by <strong><a href="#" target="_blank">Abdelrahman Elsum</a></strong></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
